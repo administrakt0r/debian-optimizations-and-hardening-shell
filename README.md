@@ -82,7 +82,7 @@ This script automatically detects your system (RAM, CPU, SSD/HDD, Debian version
 
 ```bash
 # Download
-wget https://raw.githubusercontent.com/YOUR_USERNAME/debian-optimizations-and-hardening-shell/main/setup.sh
+wget https://raw.githubusercontent.com/administrakt0r/debian-optimizations-and-hardening-shell/main/setup.sh
 
 # Make executable
 chmod +x setup.sh
@@ -94,7 +94,7 @@ sudo bash setup.sh
 Or clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/debian-optimizations-and-hardening-shell.git
+git clone https://github.com/administrakt0r/debian-optimizations-and-hardening-shell.git
 cd debian-optimizations-and-hardening-shell
 sudo bash setup.sh
 ```
